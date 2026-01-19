@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>BERTOLIS – Accompagnement administratif & formations</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1f2937;
+  line-height: 1.9;
+}
+
+header {
+  background: #0f2a44;
+  padding: 30px;
+  text-align: center;
+}
+
+header img {
+  max-width: 260px;
+}
+
+nav {
+  background: #143d63;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 15px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  display: none;
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 20px;
+}
+
+section.active {
+  display: block;
+}
+
+h1, h2, h3 {
+  color: #0f2a44;
+}
+
+img.section-img {
+  width: 100%;
+  border-radius: 14px;
+  margin: 40px 0;
+}
+
+.card {
+  background: #f8fafc;
+  padding: 40px;
+  border-radius: 16px;
+  margin: 40px 0;
+}
+
+button {
+  background: #0f2a44;
+  color: white;
+  padding: 16px 36px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #143d63;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+}
+
+footer {
+  background: #0f2a44;
+  color: white;
+  text-align: center;
+  padding: 35px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="logo-bertolis.png" alt="BERTOLIS">
+<h1>BERTOLIS</h1>
+<p>Accompagnement administratif, financier et organisationnel</p>
+</header>
+
+<nav>
+<a onclick="showPage('presentation')">Présentation</a>
+<a onclick="showPage('creation')">Création d’entreprise</a>
+<a onclick="showPage('suivi')">Suivi administratif</a>
+<a onclick="showPage('formations')">Formations</a>
+<a onclick="showPage('contact')">Contact</a>
+</nav>
+
+<!-- PRÉSENTATION -->
+<section id="presentation" class="active">
+<h2>Présentation de BERTOLIS</h2>
+
+<img class="section-img" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Entreprise">
+
+<p><strong>Betty AUBERT – Fondatrice de BERTOLIS</strong></p>
+
+<p>
+Directrice Administrative et Financière depuis plus de quinze ans, j’ai construit
+mon parcours professionnel au cœur des entreprises, au plus proche de leurs
+enjeux organisationnels, financiers et humains. J’accompagne aujourd’hui les
+créateurs d’entreprise ainsi que les dirigeants de TPE dès les premières étapes
+de la création de leur activité, puis tout au long de leur développement.
+</p>
+
+<p>
+Mon expérience m’a permis de piloter l’ensemble des fonctions supports :
+administration des ventes (ADV), contrôle de gestion, comptabilité, logistique
+et systèmes d’information. Cette vision transversale me permet d’appréhender
+l’entreprise dans sa globalité et de proposer des solutions cohérentes,
+réalistes et durables.
+</p>
+
+<p>
+J’ai également mené de nombreux projets de mise en place d’ERP (comptabilité,
+ADV, EDI, workflows), en lien avec les équipes opérationnelles. Mon approche est
+résolument pragmatique, orientée résultats, avec un objectif constant :
+simplifier les processus et sécuriser l’organisation.
+</p>
+
+<p>
+Avec BERTOLIS, je propose un accompagnement structuré, fiable et personnalisé,
+permettant aux dirigeants de se libérer de la charge administrative,
+d’améliorer leur pilotage et de se concentrer pleinement sur le développement
+de leur activité, en toute sérénité.
+</p>
+</section>
+
+<!-- CRÉATION -->
+<section id="creation">
+<h2>Création d’entreprise</h2>
+
+<img class="section-img" src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Création entreprise">
+
+<p>
+Créer son entreprise est une étape fondatrice qui engage le dirigeant sur le
+plan personnel, financier et juridique. Chaque décision prise au démarrage a
+des conséquences directes sur la rentabilité, la fiscalité, la protection
+sociale et l’organisation future de l’activité.
+</p>
+
+<p>
+Chez BERTOLIS, l’accompagnement à la création ne se limite pas aux formalités.
+Il s’agit d’un véritable travail de structuration du projet, visant à sécuriser
+les choix stratégiques et à poser des bases solides pour un développement
+pérenne.
+</p>
+
+<p>
+Nous vous accompagnons dans le choix du statut juridique (micro-entreprise,
+EI, EURL, SARL, SASU, SAS), en tenant compte de votre situation personnelle,
+de vos objectifs de croissance et de votre vision à long terme. Chaque statut
+présente des avantages et des contraintes qu’il est essentiel de maîtriser.
+</p>
+
+<p>
+Le business plan et le prévisionnel financier sont également des outils
+incontournables. Ils permettent d’anticiper les besoins, d’évaluer la
+rentabilité et de piloter l’activité dès son lancement. Enfin, nous prenons
+en charge l’ensemble des formalités administratives afin de vous permettre de
+démarrer sereinement.
+</p>
+
+<button onclick="showPage('contact')">Être accompagné</button>
+</section>
+
+<!-- SUIVI -->
+<section id="suivi">
+<h2>Suivi administratif</h2>
+
+<img class="section-img" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f" alt="Gestion administrative">
+
+<p>
+Une gestion administrative claire et structurée est un pilier essentiel de la
+pérennité d’une entreprise. Elle permet d’anticiper les échéances, de sécuriser
+les obligations légales et d’avoir une vision précise de la situation de
+l’entreprise à tout moment.
+</p>
+
+<p>
+BERTOLIS propose un accompagnement administratif sur mesure, adapté à la taille
+et aux besoins spécifiques de chaque structure. L’objectif est de soulager le
+dirigeant des tâches chronophages tout en garantissant une organisation fiable
+et efficace.
+</p>
+
+<p>
+Cet accompagnement inclut la gestion administrative courante, le suivi des
+déclarations et obligations, l’organisation des process internes et un support
+mensuel personnalisé. Vous bénéficiez ainsi d’un véritable partenaire
+administratif, impliqué et réactif.
+</p>
+
+<button onclick="showPage('contact')">Demander un accompagnement</button>
+</section>
+
+<!-- FORMATIONS -->
+<section id="formations">
+<h2>Formations professionnelles</h2>
+
+<img class="section-img" src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655" alt="Formation">
+
+<p>
+Les formations BERTOLIS sont conçues pour répondre aux besoins concrets des
+entrepreneurs et des professionnels. Elles sont orientées pratique,
+compréhension et application immédiate dans le cadre professionnel.
+</p>
+
+<button onclick="showPage('excel')">Formation Excel</button>
+<button onclick="showPage('powerbi')">Formation Power BI</button>
+<button onclick="showPage('compta')">Formation Comptabilité</button>
+</section>
+
+<!-- EXCEL -->
+<section id="excel">
+<h2>Formation Excel</h2>
+
+<p>
+La formation Excel permet de maîtriser cet outil incontournable, du niveau
+débutant à avancé. Elle s’adresse aux professionnels souhaitant gagner en
+autonomie, fiabiliser leurs données et optimiser leur organisation quotidienne.
+Les participants apprennent à structurer leurs fichiers, automatiser des
+calculs et analyser efficacement leurs données.
+</p>
+
+<button onclick="showPage('contact')">S’inscrire / Demander info</button>
+</section>
+
+<!-- POWER BI -->
+<section id="powerbi">
+<h2>Formation Power BI</h2>
+
+<p>
+La formation Power BI est une initiation à la data visualisation. Elle permet
+de transformer des données brutes en tableaux de bord clairs, dynamiques et
+décisionnels. L’objectif est de faciliter la lecture des indicateurs et
+d’améliorer la prise de décision stratégique.
+</p>
+
+<button onclick="showPage('contact')">S’inscrire / Demander info</button>
+</section>
+
+<!-- COMPTA -->
+<section id="compta">
+<h2>Formation Comptabilité</h2>
+
+<p>
+Cette formation s’adresse aux entrepreneurs souhaitant comprendre leurs
+chiffres. Elle permet de lire un bilan, interpréter un compte de résultat et
+mieux dialoguer avec les partenaires comptables. Une meilleure compréhension
+financière est un levier essentiel de pilotage.
+</p>
+
+<button onclick="showPage('contact')">S’inscrire / Demander info</button>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact</h2>
+
+<p>📞 06 10 80 11 68<br>✉️ betty.aubert@outlook.com</p>
+
+<form action="https://formspree.io/f/XXXXABCD" method="POST">
+<input type="text" name="nom" placeholder="Nom" required>
+<input type="email" name="email" placeholder="Email" required>
+
+<select name="besoin">
+<option>Création d’entreprise</option>
+<option>Suivi administratif</option>
+<option>Formation Excel</option>
+<option>Formation Power BI</option>
+<option>Formation Comptabilité</option>
+</select>
+
+<textarea name="message" placeholder="Votre message"></textarea>
+<button type="submit">Envoyer</button>
+</form>
+</section>
+
+<footer>
+© BERTOLIS – Tous droits réservés
+</footer>
+
+<script>
+function showPage(id) {
+  document.querySelectorAll("section").forEach(s => s.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
